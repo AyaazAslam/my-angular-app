@@ -1,0 +1,43 @@
+h2 {
+  font-size: 50px;
+  color: blue;
+  text-align: center;
+}
+.headingCounter {
+  width: 200px;
+  margin: auto;
+  /* height: 100px; */
+  padding: auto;
+  background-color: lightgrey;
+  /* text-decoration: dotted; */
+  border: 2px solid black;
+  font-size: 40px;
+  color: black;
+  /* border-radius: 15px; */
+  font-weight: bold;
+  text-align: center;
+}
+#AlldivHeader {
+  width: 400px;
+  display: flex;
+  justify-content: center;
+  margin: auto;
+  text-align: center;
+  padding: 20px;
+}
+button {
+  margin-right: 10px;
+  width: 200px;
+  display: inline-block;
+  font-size: 20px;
+  text-align: center;
+  font-weight: bold;
+  background-color: lightblue;
+  padding: 10px;
+  /* border-radius: 10px; */
+}
+button:hover {
+  background-color: grey;
+  color: white;
+  cursor: pointer;
+}
