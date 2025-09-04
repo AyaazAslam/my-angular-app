@@ -1,10 +1,11 @@
-<h2>First Counter App in Angular</h2>
 
-<div class="headingCounter">{{counter}}</div>
-<div id="AlldivHeader">
-  <button  (click)="handletheClick('decrement')" id="decrement" style="background-color: rgb(189, 189, 158);">Decrement</button>
-  <button (click)="handletheClick('reset')" id="reset" style="background-color: red;" >Reset</button>
-
-  <button (click)="handletheClick('increment')" id="increment" style="background-color: teal;" >Increment</button>
-
+<div [class.dark-theme]="isDarkMode">
+  <h2>First Counter App in Angular</h2>
+  <button (click)="toggleDarkMode()" class="themechange">{{isDarkMode ? 'Dark Mode' : 'Light Mode'}}</button>
+  <div class="headingCounter">{{counter}}</div>
+  <div id="AlldivHeader">
+    <button (click)="handletheClick('decrement')" id="decrement" style="background-color: rgb(189, 189, 158);">Decrement</button>
+    <button (click)="handletheClick('reset')" id="reset" style="background-color: red;" >Reset</button>
+    <button (click)="handletheClick('increment')" id="increment" style="background-color: teal;" >Increment</button>
+  </div>
 </div>
